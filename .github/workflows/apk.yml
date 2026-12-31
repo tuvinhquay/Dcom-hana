@@ -77,6 +77,85 @@ jobs:
                   <category android:name="android.intent.category.LAUNCHER"/>
                 </intent-filter>
               </activity>
+name: Build APK
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [index.html]
+permissions:
+  contents: write
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - name: Tao du an Android
+        env:
+          KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
+        run: |
+          if [ -z "$KEYSTORE_B64" ]; then echo "::error::Chua co secret KEYSTORE_B64"; exit 1; fi
+          M=android/app/src/main
+          mkdir -p $M/java/com/devcom/vungtau $M/assets $M/res/drawable
+          cp index.html $M/assets/
+          echo "$KEYSTORE_B64" | base64 -d > android/app/release.p12
+
+          cat > android/settings.gradle <<'EOF'
+          pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+          dependencyResolutionManagement { repositories { google(); mavenCentral() } }
+          rootProject.name = 'devcom'
+          include ':app'
+          EOF
+
+          cat > android/build.gradle <<'EOF'
+          plugins { id 'com.android.application' version '8.7.3' apply false }
+          EOF
+
+          cat > android/app/build.gradle <<'EOF'
+          plugins { id 'com.android.application' }
+          android {
+            namespace 'com.devcom.vungtau'
+            compileSdk 34
+            defaultConfig {
+              applicationId 'com.devcom.vungtau'
+              minSdk 29
+              targetSdk 34
+              versionCode Integer.parseInt(System.getenv('GITHUB_RUN_NUMBER') ?: '1')
+              versionName "1.${versionCode}"
+            }
+            signingConfigs {
+              release {
+                storeFile file('release.p12')
+                storeType 'pkcs12'
+                storePassword 'devcom-apk'
+                keyAlias 'devcom'
+                keyPassword 'devcom-apk'
+              }
+            }
+            buildTypes { release { signingConfig signingConfigs.release } }
+          }
+          EOF
+
+          cat > $M/AndroidManifest.xml <<'EOF'
+          <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+            <uses-permission android:name="android.permission.INTERNET"/>
+            <application android:label="DC Máy May" android:icon="@drawable/icon"
+                android:theme="@android:style/Theme.Material.Light.NoActionBar">
+              <activity android:name=".MainActivity" android:exported="true"
+                  android:configChanges="orientation|screenSize|keyboardHidden|uiMode"
+                  android:windowSoftInputMode="adjustResize">
+                <intent-filter>
+                  <action android:name="android.intent.action.MAIN"/>
+                  <category android:name="android.intent.category.LAUNCHER"/>
+                </intent-filter>
+              </activity>
             </application>
           </manifest>
           EOF
@@ -150,6 +229,16 @@ jobs:
             }
 
             @JavascriptInterface public void save(String name, String text, String type) {
+              boolean auto = name.equals("DC-saoluu-tu-dong.json");
+              if (auto) {
+                String old = getSharedPreferences("p", 0).getString("auto", null);
+                if (old != null) {
+                  try (OutputStream o = getContentResolver().openOutputStream(Uri.parse(old), "wt")) {
+                    o.write(text.getBytes(StandardCharsets.UTF_8));
+                    return;
+                  } catch (Exception ignored) {}
+                }
+              }
               String msg;
               try {
                 ContentValues c = new ContentValues();
@@ -159,6 +248,10 @@ jobs:
                 Uri u = getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, c);
                 try (OutputStream o = getContentResolver().openOutputStream(u)) {
                   o.write(text.getBytes(StandardCharsets.UTF_8));
+                }
+                if (auto) {
+                  getSharedPreferences("p", 0).edit().putString("auto", u.toString()).apply();
+                  return;
                 }
                 msg = "Đã lưu vào thư mục Download: " + name;
               } catch (Exception e) { msg = "Không lưu được file: " + e.getMessage(); }
@@ -182,4 +275,3 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh release create "v1.${{ github.run_number }}" DC-MayMay.apk --title "DC Máy May 1.${{ github.run_number }}" --notes "File cài đặt Android"
-
