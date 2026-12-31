@@ -1,0 +1,1987 @@
+{
+ "app": "dc-may",
+ "v": 2,
+ "t": "2026-12-31T09:16:07.141Z",
+ "lines": [
+  {
+   "id": "Lmx741u1zhos",
+   "name": "Chuyền 1",
+   "area": ""
+  },
+  {
+   "id": "Lmx7427ajx9q",
+   "name": "Chuyền 2",
+   "area": ""
+  },
+  {
+   "id": "Lmx742c24kbz",
+   "name": "Chuyền 3",
+   "area": ""
+  },
+  {
+   "id": "Lmx742kvm668",
+   "name": "Chuyền 4",
+   "area": ""
+  },
+  {
+   "id": "Lmx743ir33py",
+   "name": "Chuyền 5",
+   "area": ""
+  },
+  {
+   "id": "Lmybch6hvlzq",
+   "name": "Phòng mẫu",
+   "area": ""
+  }
+ ],
+ "assign": {
+  "DC0024": {
+   "line": "Lmx743ir33py",
+   "zone": "Chóp 5",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:48:08.948Z",
+   "by": "26"
+  },
+  "DC0271": {
+   "line": "Lmx741u1zhos",
+   "zone": "Chóp 1",
+   "side": "Bên trái",
+   "at": "2026-12-31T04:37:26.137Z",
+   "by": "2"
+  },
+  "DC0272": {
+   "line": "Lmx742kvm668",
+   "zone": "Thành phẩm 4",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:13:23.685Z",
+   "by": "22"
+  },
+  "DC0276": {
+   "line": "Lmx741u1zhos",
+   "zone": "Chóp 1",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:06:35.048Z",
+   "by": "1"
+  },
+  "DC0297": {
+   "line": "Lmx741u1zhos",
+   "zone": "Chóp 1",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:10:14.343Z",
+   "by": "3"
+  },
+  "DC0284": {
+   "line": "Lmx741u1zhos",
+   "zone": "Chóp 1",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:11:22.406Z",
+   "by": "4"
+  },
+  "DC0266": {
+   "line": "Lmx741u1zhos",
+   "zone": "Chóp 1",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:12:42.566Z",
+   "by": "5"
+  },
+  "DC0038": {
+   "line": "Lmx741u1zhos",
+   "zone": "Chóp 1",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:13:20.526Z",
+   "by": "6"
+  },
+  "DC0039": {
+   "line": "Lmx741u1zhos",
+   "zone": "Thành phẩm 1",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:13:57.587Z",
+   "by": "7"
+  },
+  "DC0259": {
+   "line": "Lmx741u1zhos",
+   "zone": "Thành phẩm 1",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:15:00.610Z",
+   "by": "8"
+  },
+  "DC0265": {
+   "line": "Lmx741u1zhos",
+   "zone": "Thành phẩm 1",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:15:35.715Z",
+   "by": "9"
+  },
+  "DC0325": {
+   "line": "Lmx741u1zhos",
+   "zone": "Thành phẩm 1",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:16:34.832Z",
+   "by": "10"
+  },
+  "DC0013": {
+   "line": "Lmx741u1zhos",
+   "zone": "Thành phẩm 1",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:17:15.281Z",
+   "by": "11"
+  },
+  "DC0274": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Thành phẩm 2",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:06:37.463Z",
+   "by": "19"
+  },
+  "DC0012": {
+   "line": "Lmx741u1zhos",
+   "zone": "Thành phẩm 1",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:18:49.277Z",
+   "by": "13"
+  },
+  "DC0009": {
+   "line": "Lmx741u1zhos",
+   "zone": "Thành phẩm 1",
+   "side": "Bên phải",
+   "at": "2026-12-31T06:19:36.604Z",
+   "by": "13"
+  },
+  "DC0282": {
+   "line": "Lmx741u1zhos",
+   "zone": "Thành phẩm 1",
+   "side": "Bên phải",
+   "at": "2026-12-31T06:20:24.551Z",
+   "by": "14"
+  },
+  "DC0015": {
+   "line": "Lmx741u1zhos",
+   "zone": "Thành phẩm 1",
+   "side": "Bên phải",
+   "at": "2026-12-31T06:21:59.694Z",
+   "by": "15"
+  },
+  "DC0295": {
+   "line": "Lmx741u1zhos",
+   "zone": "Thành phẩm 1",
+   "side": "Bên phải",
+   "at": "2026-12-31T06:23:50.193Z",
+   "by": "16"
+  },
+  "DC0034": {
+   "line": "Lmx741u1zhos",
+   "zone": "Thành phẩm 1",
+   "side": "Bên phải",
+   "at": "2026-12-31T06:24:23.485Z",
+   "by": "17"
+  },
+  "DC0020": {
+   "line": "Lmx741u1zhos",
+   "zone": "Thành phẩm 1",
+   "side": "Bên phải",
+   "at": "2026-12-31T06:25:24.584Z",
+   "by": "17"
+  },
+  "DC0036": {
+   "line": "Lmx741u1zhos",
+   "zone": "Chóp 1",
+   "side": "Bên phải",
+   "at": "2026-12-31T06:35:52.650Z",
+   "by": "18"
+  },
+  "DC0037": {
+   "line": "Lmx741u1zhos",
+   "zone": "Chóp 1",
+   "side": "Bên phải",
+   "at": "2026-12-31T06:36:19.149Z",
+   "by": "19"
+  },
+  "DC0307": {
+   "line": "Lmx741u1zhos",
+   "zone": "Chóp 1",
+   "side": "Bên phải",
+   "at": "2026-12-31T06:36:51.678Z",
+   "by": "20"
+  },
+  "DC0306": {
+   "line": "Lmx741u1zhos",
+   "zone": "Chóp 1",
+   "side": "Bên phải",
+   "at": "2026-12-31T06:37:29.450Z",
+   "by": "21"
+  },
+  "DC0316": {
+   "line": "Lmx741u1zhos",
+   "zone": "Chóp 1",
+   "side": "Bên phải",
+   "at": "2026-12-31T06:39:25.240Z",
+   "by": "22"
+  },
+  "DC0058": {
+   "line": "Lmx741u1zhos",
+   "zone": "Chóp 1",
+   "side": "Bên phải",
+   "at": "2026-12-31T06:39:59.169Z",
+   "by": "23"
+  },
+  "DC0279": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Chóp 2",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:47:23.851Z",
+   "by": "6"
+  },
+  "DC0285": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Chóp 2",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:47:02.482Z",
+   "by": "6"
+  },
+  "DC0262": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Chóp 2",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:46:41.459Z",
+   "by": "6"
+  },
+  "DC0290": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Chóp 2",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:46:15.297Z",
+   "by": "6"
+  },
+  "DC0260": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Chóp 2",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:45:40.193Z",
+   "by": "6"
+  },
+  "DC0246": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Chóp 2",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:44:54.481Z",
+   "by": "6"
+  },
+  "DC0245": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Chóp 2",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:48:26.408Z",
+   "by": "7"
+  },
+  "DC0035": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Chóp 2",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:49:33.857Z",
+   "by": "8"
+  },
+  "DC0298": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Chóp 2",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:50:36.663Z",
+   "by": "9"
+  },
+  "DC0342": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Thành phẩm 2",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:51:18.217Z",
+   "by": "10"
+  },
+  "DC0328": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Thành phẩm 2",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:52:05.861Z",
+   "by": "11"
+  },
+  "DC0264": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Thành phẩm 2",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:57:12.325Z",
+   "by": "12"
+  },
+  "DC0008": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Thành phẩm 2",
+   "side": "Bên trái",
+   "at": "2026-12-31T06:57:44.014Z",
+   "by": "13"
+  },
+  "DC0329": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Thành phẩm 2",
+   "side": "Bên phải",
+   "at": "2026-12-31T06:59:08.278Z",
+   "by": "14"
+  },
+  "DC0299": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Thành phẩm 2",
+   "side": "Bên phải",
+   "at": "2026-12-31T06:59:57.252Z",
+   "by": "15"
+  },
+  "DC0242": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Thành phẩm 2",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:01:38.581Z",
+   "by": "16"
+  },
+  "DC0292": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Thành phẩm 2",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:02:25.777Z",
+   "by": "17"
+  },
+  "DC0033": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Thành phẩm 2",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:04:43.598Z",
+   "by": "18"
+  },
+  "DC0019": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Thành phẩm 2",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:07:39.074Z",
+   "by": "20"
+  },
+  "DC0044": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Thành phẩm 2",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:08:16.188Z",
+   "by": "21"
+  },
+  "DC0320": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Chóp 2",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:10:26.553Z",
+   "by": "22"
+  },
+  "DC0315": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Chóp 2",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:11:01.230Z",
+   "by": "23"
+  },
+  "DC0303": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Chóp 2",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:12:00.863Z",
+   "by": "24"
+  },
+  "DC0319": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Chóp 2",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:12:32.216Z",
+   "by": "25"
+  },
+  "DC0322": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Chóp 2",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:13:39.300Z",
+   "by": "26"
+  },
+  "DC0296": {
+   "line": "Lmx742c24kbz",
+   "zone": "Chóp 3",
+   "side": "Bên trái",
+   "at": "2026-12-31T07:17:07.561Z",
+   "by": "1"
+  },
+  "DC0286": {
+   "line": "Lmx742c24kbz",
+   "zone": "Chóp 3",
+   "side": "Bên trái",
+   "at": "2026-12-31T07:18:06.491Z",
+   "by": "2"
+  },
+  "DC0277": {
+   "line": "Lmx742c24kbz",
+   "zone": "Chóp 3",
+   "side": "Bên trái",
+   "at": "2026-12-31T07:18:39.596Z",
+   "by": "3"
+  },
+  "DC0258": {
+   "line": "Lmx742c24kbz",
+   "zone": "Chóp 3",
+   "side": "Bên trái",
+   "at": "2026-12-31T07:19:15.216Z",
+   "by": "4"
+  },
+  "DC0263": {
+   "line": "Lmx742c24kbz",
+   "zone": "Chóp 3",
+   "side": "Bên trái",
+   "at": "2026-12-31T07:20:06.218Z",
+   "by": "5"
+  },
+  "DC0339": {
+   "line": "Lmx742c24kbz",
+   "zone": "Chóp 3",
+   "side": "Bên trái",
+   "at": "2026-12-31T07:20:48.177Z",
+   "by": "6"
+  },
+  "DC0255": {
+   "line": "Lmx742c24kbz",
+   "zone": "Thành phẩm 3",
+   "side": "Bên trái",
+   "at": "2026-12-31T07:23:52.989Z",
+   "by": "7"
+  },
+  "DC0293": {
+   "line": "Lmx742c24kbz",
+   "zone": "Thành phẩm 3",
+   "side": "Bên trái",
+   "at": "2026-12-31T07:24:47.924Z",
+   "by": "8"
+  },
+  "DC0327": {
+   "line": "Lmx742c24kbz",
+   "zone": "Thành phẩm 3",
+   "side": "Bên trái",
+   "at": "2026-12-31T07:25:28.773Z",
+   "by": "9"
+  },
+  "DC0016": {
+   "line": "Lmx742c24kbz",
+   "zone": "Thành phẩm 3",
+   "side": "Bên trái",
+   "at": "2026-12-31T07:26:32.352Z",
+   "by": "10"
+  },
+  "DC0051": {
+   "line": "Lmx742c24kbz",
+   "zone": "Thành phẩm 3",
+   "side": "Bên trái",
+   "at": "2026-12-31T07:27:56.740Z",
+   "by": "11"
+  },
+  "DC0324": {
+   "line": "Lmx742c24kbz",
+   "zone": "Thành phẩm 3",
+   "side": "Bên trái",
+   "at": "2026-12-31T07:29:09.840Z",
+   "by": "12"
+  },
+  "DC0312": {
+   "line": "Lmx742c24kbz",
+   "zone": "Chóp 3",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:30:30.212Z",
+   "by": "13"
+  },
+  "DC0310": {
+   "line": "Lmx742c24kbz",
+   "zone": "Chóp 3",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:31:48.745Z",
+   "by": "15"
+  },
+  "DC0311": {
+   "line": "Lmx742c24kbz",
+   "zone": "Chóp 3",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:32:33.910Z",
+   "by": "16"
+  },
+  "DC0321": {
+   "line": "Lmx742c24kbz",
+   "zone": "Chóp 3",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:33:00.898Z",
+   "by": "17"
+  },
+  "DC0313": {
+   "line": "Lmx742c24kbz",
+   "zone": "Chóp 3",
+   "side": "Bên trái",
+   "at": "2026-12-31T07:33:45.838Z",
+   "by": "18"
+  },
+  "DC0017": {
+   "line": "Lmx742c24kbz",
+   "zone": "Thành phẩm 3",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:34:28.317Z",
+   "by": "19"
+  },
+  "DC0287": {
+   "line": "Lmx742c24kbz",
+   "zone": "Chóp 3",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:38:19.779Z",
+   "by": "20"
+  },
+  "DC0334": {
+   "line": "Lmx742c24kbz",
+   "zone": "Thành phẩm 3",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:39:53.776Z",
+   "by": "22"
+  },
+  "DC0060": {
+   "line": "Lmx742c24kbz",
+   "zone": "Thành phẩm 3",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:41:00.432Z",
+   "by": "23"
+  },
+  "DC0301": {
+   "line": "Lmx742c24kbz",
+   "zone": "Thành phẩm 3",
+   "side": "Bên phải",
+   "at": "2026-12-31T07:42:09.705Z",
+   "by": "24"
+  },
+  "DC0007": {
+   "line": "Lmx742kvm668",
+   "zone": "Thành phẩm 4",
+   "side": "Bên trái",
+   "at": "2026-12-31T07:56:21.320Z",
+   "by": "1"
+  },
+  "DC0281": {
+   "line": "Lmx742kvm668",
+   "zone": "Thành phẩm 4",
+   "side": "Bên trái",
+   "at": "2026-12-31T07:56:57.308Z",
+   "by": "2"
+  },
+  "DC0332": {
+   "line": "Lmx742kvm668",
+   "zone": "Thành phẩm 4",
+   "side": "Bên trái",
+   "at": "2026-12-31T07:57:37.510Z",
+   "by": "3"
+  },
+  "DC0280": {
+   "line": "Lmx742kvm668",
+   "zone": "Thành phẩm 4",
+   "side": "Bên trái",
+   "at": "2026-12-31T07:58:18.884Z",
+   "by": "4"
+  },
+  "DC0045": {
+   "line": "Lmx742kvm668",
+   "zone": "Thành phẩm 4",
+   "side": "Bên trái",
+   "at": "2026-12-31T07:59:32.002Z",
+   "by": "5"
+  },
+  "DC0336": {
+   "line": "Lmx742kvm668",
+   "zone": "Thành phẩm 4",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:00:32.910Z",
+   "by": "6"
+  },
+  "CD002748": {
+   "line": "Lmx742kvm668",
+   "zone": "Thành phẩm 4",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:01:14.206Z",
+   "by": "7"
+  },
+  "DC0338": {
+   "line": "Lmx742kvm668",
+   "zone": "Chóp 4",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:01:53.920Z",
+   "by": "8"
+  },
+  "DC0081": {
+   "line": "Lmx742kvm668",
+   "zone": "Chóp 4",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:02:30.799Z",
+   "by": "9"
+  },
+  "DC0300": {
+   "line": "Lmx742kvm668",
+   "zone": "Chóp 4",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:03:04.245Z",
+   "by": "10"
+  },
+  "DC0302": {
+   "line": "Lmx742kvm668",
+   "zone": "Chóp 4",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:03:39.023Z",
+   "by": "11"
+  },
+  "DC0267": {
+   "line": "Lmx742kvm668",
+   "zone": "Chóp 4",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:04:33.780Z",
+   "by": "12"
+  },
+  "DC0275": {
+   "line": "Lmx742kvm668",
+   "zone": "Chóp 4",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:05:26.251Z",
+   "by": "13"
+  },
+  "DC0294": {
+   "line": "Lmx742kvm668",
+   "zone": "Chóp 4",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:05:55.881Z",
+   "by": "14"
+  },
+  "DC0308": {
+   "line": "Lmx742kvm668",
+   "zone": "Chóp 4",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:08:01.587Z",
+   "by": "15"
+  },
+  "DC0309": {
+   "line": "Lmx742kvm668",
+   "zone": "Chóp 4",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:08:32.387Z",
+   "by": "16"
+  },
+  "DC0304": {
+   "line": "Lmx742kvm668",
+   "zone": "Chóp 4",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:08:57.886Z",
+   "by": "17"
+  },
+  "DC0314": {
+   "line": "Lmx742kvm668",
+   "zone": "Chóp 4",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:09:27.078Z",
+   "by": "18"
+  },
+  "DC0050": {
+   "line": "Lmx742kvm668",
+   "zone": "Thành phẩm 4",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:10:32.044Z",
+   "by": "19"
+  },
+  "NT000934": {
+   "line": "Lmx742kvm668",
+   "zone": "Thành phẩm 4",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:11:11.621Z",
+   "by": "20"
+  },
+  "DC0022": {
+   "line": "Lmx742kvm668",
+   "zone": "Thành phẩm 4",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:11:54.927Z",
+   "by": "21"
+  },
+  "DC0250": {
+   "line": "Lmx742kvm668",
+   "zone": "Chóp 4",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:14:17.076Z",
+   "by": "23"
+  },
+  "DC0330": {
+   "line": "Lmx742kvm668",
+   "zone": "Thành phẩm 4",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:15:07.040Z",
+   "by": "24"
+  },
+  "DC0333": {
+   "line": "Lmx742kvm668",
+   "zone": "Thành phẩm 4",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:15:40.798Z",
+   "by": "25"
+  },
+  "DC0010": {
+   "line": "Lmx742kvm668",
+   "zone": "Chóp 4",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:26:29.632Z",
+   "by": "26"
+  },
+  "CD002800": {
+   "line": "Lmx743ir33py",
+   "zone": "Chóp 5",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:27:43.475Z",
+   "by": "1"
+  },
+  "CD002786": {
+   "line": "Lmx743ir33py",
+   "zone": "Chóp 5",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:28:24.532Z",
+   "by": "2"
+  },
+  "DC0026": {
+   "line": "Lmx743ir33py",
+   "zone": "Chóp 5",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:29:22.503Z",
+   "by": "3"
+  },
+  "DC0021": {
+   "line": "Lmx743ir33py",
+   "zone": "Chóp 5",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:30:33.347Z",
+   "by": "4"
+  },
+  "DC0237": {
+   "line": "Lmx743ir33py",
+   "zone": "Chóp 5",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:31:29.662Z",
+   "by": "5"
+  },
+  "DC0023": {
+   "line": "Lmx743ir33py",
+   "zone": "Chóp 5",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:32:35.115Z",
+   "by": "6"
+  },
+  "CD002274": {
+   "line": "Lmx743ir33py",
+   "zone": "Thành phẩm 5",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:33:32.626Z",
+   "by": "7"
+  },
+  "DC0269": {
+   "line": "Lmx743ir33py",
+   "zone": "Thành phẩm 5",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:34:09.071Z",
+   "by": "8"
+  },
+  "DC0270": {
+   "line": "Lmx743ir33py",
+   "zone": "Thành phẩm 5",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:35:12.303Z",
+   "by": "9"
+  },
+  "DC0268": {
+   "line": "Lmx743ir33py",
+   "zone": "Thành phẩm 5",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:35:47.188Z",
+   "by": "10"
+  },
+  "DC0048": {
+   "line": "Lmx743ir33py",
+   "zone": "Thành phẩm 5",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:36:16.193Z",
+   "by": "11"
+  },
+  "DC0257": {
+   "line": "Lmx743ir33py",
+   "zone": "Thành phẩm 5",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:37:20.369Z",
+   "by": "12"
+  },
+  "DC0288": {
+   "line": "Lmx743ir33py",
+   "zone": "Thành phẩm 5",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:38:22.994Z",
+   "by": "13"
+  },
+  "DC0283": {
+   "line": "Lmx743ir33py",
+   "zone": "Thành phẩm 5",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:38:52.212Z",
+   "by": "14"
+  },
+  "DC0273": {
+   "line": "Lmx743ir33py",
+   "zone": "Thành phẩm 5",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:39:36.764Z",
+   "by": "15"
+  },
+  "DC0289": {
+   "line": "Lmx743ir33py",
+   "zone": "Thành phẩm 5",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:40:05.567Z",
+   "by": "16"
+  },
+  "DC0056": {
+   "line": "Lmx743ir33py",
+   "zone": "Thành phẩm 5",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:40:49.364Z",
+   "by": "17"
+  },
+  "DC0305": {
+   "line": "Lmx743ir33py",
+   "zone": "Thành phẩm 5",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:41:19.498Z",
+   "by": "17l8"
+  },
+  "DC0075": {
+   "line": "Lmx743ir33py",
+   "zone": "Thành phẩm 5",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:42:23.770Z",
+   "by": "20"
+  },
+  "DC0317": {
+   "line": "Lmx743ir33py",
+   "zone": "Thành phẩm 5",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:42:55.628Z",
+   "by": "21"
+  },
+  "DC0278": {
+   "line": "Lmx743ir33py",
+   "zone": "Thành phẩm 5",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:43:25.244Z",
+   "by": "22"
+  },
+  "DC0261": {
+   "line": "Lmx743ir33py",
+   "zone": "Chóp 5",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:43:56.758Z",
+   "by": "23"
+  },
+  "DC0291": {
+   "line": "Lmx743ir33py",
+   "zone": "Thành phẩm 5",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:44:24.711Z",
+   "by": "24"
+  },
+  "DC0025": {
+   "line": "Lmx743ir33py",
+   "zone": "Chóp 5",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:45:43.978Z",
+   "by": "25"
+  },
+  "NT004723": {
+   "line": "Lmx743ir33py",
+   "zone": "Chóp 5",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:49:27.160Z",
+   "by": "27"
+  },
+  "NT003365": {
+   "line": "Lmx743ir33py",
+   "zone": "Chóp 5",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:49:52.806Z",
+   "by": "28"
+  },
+  "XINGBAOXB-818D": {
+   "line": "Lmx743ir33py",
+   "zone": "Chóp 5",
+   "side": "Bên trái",
+   "at": "2026-12-31T08:52:53.879Z",
+   "by": ""
+  },
+  "DC0356": {
+   "line": "Lmx742kvm668",
+   "zone": "Chóp 4",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:54:57.962Z",
+   "by": ""
+  },
+  "CD0357": {
+   "line": "Lmx742kvm668",
+   "zone": "",
+   "side": "",
+   "at": "2026-12-31T08:56:07.697Z",
+   "by": ""
+  },
+  "CD0358": {
+   "line": "Lmx7427ajx9q",
+   "zone": "Thành phẩm 2",
+   "side": "Bên phải",
+   "at": "2026-12-31T08:58:17.564Z",
+   "by": ""
+  },
+  "DC0359": {
+   "line": "Lmx741u1zhos",
+   "zone": "Thành phẩm 1",
+   "side": "Bên trái",
+   "at": "2026-12-31T09:04:00.957Z",
+   "by": ""
+  },
+  "DC0337": {
+   "line": "Lmybch6hvlzq",
+   "zone": "Phòng mẫu 1",
+   "side": "Bên trái",
+   "at": "2026-12-31T09:13:53.276Z",
+   "by": "1"
+  },
+  "DC0049": {
+   "line": "Lmybch6hvlzq",
+   "zone": "Phòng mẫu 1",
+   "side": "Bên trái",
+   "at": "2026-12-31T09:14:20.687Z",
+   "by": "2"
+  },
+  "DC0318": {
+   "line": "Lmybch6hvlzq",
+   "zone": "Phòng mẫu 1",
+   "side": "Bên trái",
+   "at": "2026-12-31T09:14:51.953Z",
+   "by": "3"
+  },
+  "DC0323": {
+   "line": "Lmybch6hvlzq",
+   "zone": "Phòng mẫu 1",
+   "side": "Bên trái",
+   "at": "2026-12-31T09:15:38.519Z",
+   "by": "4"
+  }
+ },
+ "areas": [
+  "Xưởng Devcom",
+  "Xưởng phức hợp CĐ",
+  "Xưởng Bình Ba"
+ ],
+ "zones": [
+  "Chóp 1",
+  "Chóp 2",
+  "Chóp 3",
+  "Chóp 4",
+  "Chóp 5",
+  "Thành phẩm 1",
+  "Thành phẩm 2",
+  "Thành phẩm 3",
+  "Thành phẩm 4",
+  "Thành phẩm 5",
+  "Phòng mẫu 1"
+ ],
+ "sides": [
+  "Bên trái",
+  "Bên phải"
+ ],
+ "custom": [
+  {
+   "c": "XINGBAOXB-818D",
+   "co": "Thêm mới",
+   "r": "",
+   "g": "10. Máy dập & đục lỗ",
+   "t": "Máy đóng nút",
+   "m": "XB-818D",
+   "s": "XB-818D",
+   "l": "Xưởng Hana",
+   "o": "Devcom",
+   "n": "",
+   "at": "2026-12-31T08:52:53.865Z"
+  },
+  {
+   "c": "DC0356",
+   "co": "Thêm mới",
+   "r": "",
+   "g": "Đóng nút xing Bao",
+   "t": "Đóng nút",
+   "m": "XB-818D",
+   "s": "XB-818D",
+   "l": "Xưởng Hana",
+   "o": "Devcom",
+   "n": "",
+   "at": "2026-12-31T08:54:57.904Z"
+  },
+  {
+   "c": "CD0357",
+   "co": "Thêm mới",
+   "r": "",
+   "g": "Đóng nút",
+   "t": "Đóng nút",
+   "m": "XB-818D",
+   "s": "XB-818D",
+   "l": "Xưởng Hana",
+   "o": "Devcom",
+   "n": "",
+   "at": "2026-12-31T08:56:07.659Z"
+  },
+  {
+   "c": "CD0358",
+   "co": "Thêm mới",
+   "r": "",
+   "g": "6. Máy đóng nút",
+   "t": "Đóng nút",
+   "m": "XB-818D",
+   "s": "XB-818D",
+   "l": "Xưởng Hana",
+   "o": "Devcom",
+   "n": "",
+   "at": "2026-12-31T08:58:17.554Z"
+  },
+  {
+   "c": "DC0359",
+   "co": "Thêm mới",
+   "r": "",
+   "g": "Hai xima",
+   "t": "Máy đóng tem (ép nhiệt)",
+   "m": "1515-Td2",
+   "s": "250715020",
+   "l": "Xưởng Hana",
+   "o": "Devcom",
+   "n": "",
+   "at": "2026-12-31T09:04:00.934Z"
+  }
+ ],
+ "over": {},
+ "del": {},
+ "log": [
+  {
+   "t": "2026-12-31T09:15:38.519Z",
+   "c": "DC0323",
+   "m": "Gán vào Phòng mẫu · Phòng mẫu 1 · Bên trái",
+   "by": "4"
+  },
+  {
+   "t": "2026-12-31T09:14:51.953Z",
+   "c": "DC0318",
+   "m": "Gán vào Phòng mẫu · Phòng mẫu 1 · Bên trái",
+   "by": "3"
+  },
+  {
+   "t": "2026-12-31T09:14:20.687Z",
+   "c": "DC0049",
+   "m": "Gán vào Phòng mẫu · Phòng mẫu 1 · Bên trái",
+   "by": "2"
+  },
+  {
+   "t": "2026-12-31T09:13:53.277Z",
+   "c": "DC0337",
+   "m": "Gán vào Phòng mẫu · Phòng mẫu 1 · Bên trái",
+   "by": "1"
+  },
+  {
+   "t": "2026-12-31T09:04:00.957Z",
+   "c": "DC0359",
+   "m": "Gán vào Chuyền 1 · Thành phẩm 1 · Bên trái",
+   "by": ""
+  },
+  {
+   "t": "2026-12-31T09:04:00.939Z",
+   "c": "DC0359",
+   "m": "Thêm máy mới vào danh sách",
+   "by": "28"
+  },
+  {
+   "t": "2026-12-31T08:58:17.564Z",
+   "c": "CD0358",
+   "m": "Gán vào Chuyền 2 · Thành phẩm 2 · Bên phải",
+   "by": ""
+  },
+  {
+   "t": "2026-12-31T08:58:17.555Z",
+   "c": "CD0358",
+   "m": "Thêm máy mới vào danh sách",
+   "by": "28"
+  },
+  {
+   "t": "2026-12-31T08:56:07.697Z",
+   "c": "CD0357",
+   "m": "Gán vào Chuyền 4",
+   "by": ""
+  },
+  {
+   "t": "2026-12-31T08:56:07.665Z",
+   "c": "CD0357",
+   "m": "Thêm máy mới vào danh sách",
+   "by": "28"
+  },
+  {
+   "t": "2026-12-31T08:54:57.963Z",
+   "c": "DC0356",
+   "m": "Gán vào Chuyền 4 · Chóp 4 · Bên phải",
+   "by": ""
+  },
+  {
+   "t": "2026-12-31T08:54:57.914Z",
+   "c": "DC0356",
+   "m": "Thêm máy mới vào danh sách",
+   "by": "28"
+  },
+  {
+   "t": "2026-12-31T08:52:53.879Z",
+   "c": "XINGBAOXB-818D",
+   "m": "Gán vào Chuyền 5 · Chóp 5 · Bên trái",
+   "by": ""
+  },
+  {
+   "t": "2026-12-31T08:52:53.866Z",
+   "c": "XINGBAOXB-818D",
+   "m": "Thêm máy mới vào danh sách",
+   "by": "28"
+  },
+  {
+   "t": "2026-12-31T08:49:52.806Z",
+   "c": "NT003365",
+   "m": "Gán vào Chuyền 5 · Chóp 5 · Bên phải",
+   "by": "28"
+  },
+  {
+   "t": "2026-12-31T08:49:27.160Z",
+   "c": "NT004723",
+   "m": "Gán vào Chuyền 5 · Chóp 5 · Bên phải",
+   "by": "27"
+  },
+  {
+   "t": "2026-12-31T08:48:08.952Z",
+   "c": "DC0024",
+   "m": "Chuyển từ Chuyền 1 · Chóp 1 bên trái sang Chuyền 5 · Chóp 5 · Bên phải",
+   "by": "26"
+  },
+  {
+   "t": "2026-12-31T08:45:43.990Z",
+   "c": "DC0025",
+   "m": "Gán vào Chuyền 5 · Chóp 5 · Bên phải",
+   "by": "25"
+  },
+  {
+   "t": "2026-12-31T08:44:24.711Z",
+   "c": "DC0291",
+   "m": "Gán vào Chuyền 5 · Thành phẩm 5 · Bên phải",
+   "by": "24"
+  },
+  {
+   "t": "2026-12-31T08:43:56.758Z",
+   "c": "DC0261",
+   "m": "Gán vào Chuyền 5 · Chóp 5 · Bên phải",
+   "by": "23"
+  },
+  {
+   "t": "2026-12-31T08:43:25.244Z",
+   "c": "DC0278",
+   "m": "Gán vào Chuyền 5 · Thành phẩm 5 · Bên phải",
+   "by": "22"
+  },
+  {
+   "t": "2026-12-31T08:42:55.631Z",
+   "c": "DC0317",
+   "m": "Gán vào Chuyền 5 · Thành phẩm 5 · Bên phải",
+   "by": "21"
+  },
+  {
+   "t": "2026-12-31T08:42:23.770Z",
+   "c": "DC0075",
+   "m": "Gán vào Chuyền 5 · Thành phẩm 5 · Bên phải",
+   "by": "20"
+  },
+  {
+   "t": "2026-12-31T08:41:19.498Z",
+   "c": "DC0305",
+   "m": "Gán vào Chuyền 5 · Thành phẩm 5 · Bên phải",
+   "by": "17l8"
+  },
+  {
+   "t": "2026-12-31T08:40:49.366Z",
+   "c": "DC0056",
+   "m": "Gán vào Chuyền 5 · Thành phẩm 5 · Bên phải",
+   "by": "17"
+  },
+  {
+   "t": "2026-12-31T08:40:05.567Z",
+   "c": "DC0289",
+   "m": "Gán vào Chuyền 5 · Thành phẩm 5 · Bên phải",
+   "by": "16"
+  },
+  {
+   "t": "2026-12-31T08:39:36.764Z",
+   "c": "DC0273",
+   "m": "Gán vào Chuyền 5 · Thành phẩm 5 · Bên phải",
+   "by": "15"
+  },
+  {
+   "t": "2026-12-31T08:38:52.212Z",
+   "c": "DC0283",
+   "m": "Gán vào Chuyền 5 · Thành phẩm 5 · Bên trái",
+   "by": "14"
+  },
+  {
+   "t": "2026-12-31T08:38:22.994Z",
+   "c": "DC0288",
+   "m": "Gán vào Chuyền 5 · Thành phẩm 5 · Bên trái",
+   "by": "13"
+  },
+  {
+   "t": "2026-12-31T08:37:20.369Z",
+   "c": "DC0257",
+   "m": "Gán vào Chuyền 5 · Thành phẩm 5 · Bên trái",
+   "by": "12"
+  },
+  {
+   "t": "2026-12-31T08:36:16.193Z",
+   "c": "DC0048",
+   "m": "Gán vào Chuyền 5 · Thành phẩm 5 · Bên trái",
+   "by": "11"
+  },
+  {
+   "t": "2026-12-31T08:35:47.188Z",
+   "c": "DC0268",
+   "m": "Gán vào Chuyền 5 · Thành phẩm 5 · Bên trái",
+   "by": "10"
+  },
+  {
+   "t": "2026-12-31T08:35:12.307Z",
+   "c": "DC0270",
+   "m": "Gán vào Chuyền 5 · Thành phẩm 5 · Bên trái",
+   "by": "9"
+  },
+  {
+   "t": "2026-12-31T08:34:09.071Z",
+   "c": "DC0269",
+   "m": "Gán vào Chuyền 5 · Thành phẩm 5 · Bên trái",
+   "by": "8"
+  },
+  {
+   "t": "2026-12-31T08:33:32.626Z",
+   "c": "CD002274",
+   "m": "Gán vào Chuyền 5 · Thành phẩm 5 · Bên trái",
+   "by": "7"
+  },
+  {
+   "t": "2026-12-31T08:32:35.115Z",
+   "c": "DC0023",
+   "m": "Gán vào Chuyền 5 · Chóp 5 · Bên trái",
+   "by": "6"
+  },
+  {
+   "t": "2026-12-31T08:31:29.662Z",
+   "c": "DC0237",
+   "m": "Gán vào Chuyền 5 · Chóp 5 · Bên trái",
+   "by": "5"
+  },
+  {
+   "t": "2026-12-31T08:30:33.347Z",
+   "c": "DC0021",
+   "m": "Gán vào Chuyền 5 · Chóp 5 · Bên trái",
+   "by": "4"
+  },
+  {
+   "t": "2026-12-31T08:29:22.503Z",
+   "c": "DC0026",
+   "m": "Gán vào Chuyền 5 · Chóp 5 · Bên trái",
+   "by": "3"
+  },
+  {
+   "t": "2026-12-31T08:28:24.532Z",
+   "c": "CD002786",
+   "m": "Gán vào Chuyền 5 · Chóp 5 · Bên trái",
+   "by": "2"
+  },
+  {
+   "t": "2026-12-31T08:27:43.475Z",
+   "c": "CD002800",
+   "m": "Gán vào Chuyền 5 · Chóp 5 · Bên trái",
+   "by": "1"
+  },
+  {
+   "t": "2026-12-31T08:26:29.636Z",
+   "c": "DC0010",
+   "m": "Gán vào Chuyền 4 · Chóp 4 · Bên phải",
+   "by": "26"
+  },
+  {
+   "t": "2026-12-31T08:15:40.798Z",
+   "c": "DC0333",
+   "m": "Gán vào Chuyền 4 · Thành phẩm 4 · Bên phải",
+   "by": "25"
+  },
+  {
+   "t": "2026-12-31T08:15:07.042Z",
+   "c": "DC0330",
+   "m": "Gán vào Chuyền 4 · Thành phẩm 4 · Bên phải",
+   "by": "24"
+  },
+  {
+   "t": "2026-12-31T08:14:17.081Z",
+   "c": "DC0250",
+   "m": "Gán vào Chuyền 4 · Chóp 4 · Bên phải",
+   "by": "23"
+  },
+  {
+   "t": "2026-12-31T08:13:23.688Z",
+   "c": "DC0272",
+   "m": "Chuyển từ Chuyền 1 · Chóp 1 · Bên trái sang Chuyền 4 · Thành phẩm 4 · Bên phải",
+   "by": "22"
+  },
+  {
+   "t": "2026-12-31T08:11:54.927Z",
+   "c": "DC0022",
+   "m": "Gán vào Chuyền 4 · Thành phẩm 4 · Bên phải",
+   "by": "21"
+  },
+  {
+   "t": "2026-12-31T08:11:11.621Z",
+   "c": "NT000934",
+   "m": "Gán vào Chuyền 4 · Thành phẩm 4 · Bên phải",
+   "by": "20"
+  },
+  {
+   "t": "2026-12-31T08:10:32.094Z",
+   "c": "DC0050",
+   "m": "Gán vào Chuyền 4 · Thành phẩm 4 · Bên phải",
+   "by": "19"
+  },
+  {
+   "t": "2026-12-31T08:09:27.078Z",
+   "c": "DC0314",
+   "m": "Gán vào Chuyền 4 · Chóp 4 · Bên phải",
+   "by": "18"
+  },
+  {
+   "t": "2026-12-31T08:08:57.886Z",
+   "c": "DC0304",
+   "m": "Gán vào Chuyền 4 · Chóp 4 · Bên phải",
+   "by": "17"
+  },
+  {
+   "t": "2026-12-31T08:08:32.387Z",
+   "c": "DC0309",
+   "m": "Gán vào Chuyền 4 · Chóp 4 · Bên phải",
+   "by": "16"
+  },
+  {
+   "t": "2026-12-31T08:08:01.587Z",
+   "c": "DC0308",
+   "m": "Gán vào Chuyền 4 · Chóp 4 · Bên phải",
+   "by": "15"
+  },
+  {
+   "t": "2026-12-31T08:05:55.881Z",
+   "c": "DC0294",
+   "m": "Gán vào Chuyền 4 · Chóp 4 · Bên trái",
+   "by": "14"
+  },
+  {
+   "t": "2026-12-31T08:05:26.251Z",
+   "c": "DC0275",
+   "m": "Gán vào Chuyền 4 · Chóp 4 · Bên trái",
+   "by": "13"
+  },
+  {
+   "t": "2026-12-31T08:04:33.780Z",
+   "c": "DC0267",
+   "m": "Gán vào Chuyền 4 · Chóp 4 · Bên trái",
+   "by": "12"
+  },
+  {
+   "t": "2026-12-31T08:03:39.024Z",
+   "c": "DC0302",
+   "m": "Gán vào Chuyền 4 · Chóp 4 · Bên trái",
+   "by": "11"
+  },
+  {
+   "t": "2026-12-31T08:03:04.245Z",
+   "c": "DC0300",
+   "m": "Gán vào Chuyền 4 · Chóp 4 · Bên trái",
+   "by": "10"
+  },
+  {
+   "t": "2026-12-31T08:02:30.799Z",
+   "c": "DC0081",
+   "m": "Gán vào Chuyền 4 · Chóp 4 · Bên trái",
+   "by": "9"
+  },
+  {
+   "t": "2026-12-31T08:01:53.920Z",
+   "c": "DC0338",
+   "m": "Gán vào Chuyền 4 · Chóp 4 · Bên trái",
+   "by": "8"
+  },
+  {
+   "t": "2026-12-31T08:01:14.206Z",
+   "c": "CD002748",
+   "m": "Gán vào Chuyền 4 · Thành phẩm 4 · Bên trái",
+   "by": "7"
+  },
+  {
+   "t": "2026-12-31T08:00:32.910Z",
+   "c": "DC0336",
+   "m": "Gán vào Chuyền 4 · Thành phẩm 4 · Bên trái",
+   "by": "6"
+  },
+  {
+   "t": "2026-12-31T07:59:32.008Z",
+   "c": "DC0045",
+   "m": "Gán vào Chuyền 4 · Thành phẩm 4 · Bên trái",
+   "by": "5"
+  },
+  {
+   "t": "2026-12-31T07:58:18.898Z",
+   "c": "DC0280",
+   "m": "Gán vào Chuyền 4 · Thành phẩm 4 · Bên trái",
+   "by": "4"
+  },
+  {
+   "t": "2026-12-31T07:57:37.510Z",
+   "c": "DC0332",
+   "m": "Gán vào Chuyền 4 · Thành phẩm 4 · Bên trái",
+   "by": "3"
+  },
+  {
+   "t": "2026-12-31T07:56:57.308Z",
+   "c": "DC0281",
+   "m": "Gán vào Chuyền 4 · Thành phẩm 4 · Bên trái",
+   "by": "2"
+  },
+  {
+   "t": "2026-12-31T07:56:21.325Z",
+   "c": "DC0007",
+   "m": "Gán vào Chuyền 4 · Thành phẩm 4 · Bên trái",
+   "by": "1"
+  },
+  {
+   "t": "2026-12-31T07:42:09.705Z",
+   "c": "DC0301",
+   "m": "Gán vào Chuyền 3 · Thành phẩm 3 · Bên phải",
+   "by": "24"
+  },
+  {
+   "t": "2026-12-31T07:41:00.432Z",
+   "c": "DC0060",
+   "m": "Gán vào Chuyền 3 · Thành phẩm 3 · Bên phải",
+   "by": "23"
+  },
+  {
+   "t": "2026-12-31T07:39:53.776Z",
+   "c": "DC0334",
+   "m": "Gán vào Chuyền 3 · Thành phẩm 3 · Bên phải",
+   "by": "22"
+  },
+  {
+   "t": "2026-12-31T07:38:19.783Z",
+   "c": "DC0287",
+   "m": "Gán vào Chuyền 3 · Chóp 3 · Bên phải",
+   "by": "20"
+  },
+  {
+   "t": "2026-12-31T07:34:28.323Z",
+   "c": "DC0017",
+   "m": "Gán vào Chuyền 3 · Thành phẩm 3 · Bên phải",
+   "by": "19"
+  },
+  {
+   "t": "2026-12-31T07:33:45.838Z",
+   "c": "DC0313",
+   "m": "Gán vào Chuyền 3 · Chóp 3 · Bên trái",
+   "by": "18"
+  },
+  {
+   "t": "2026-12-31T07:33:00.898Z",
+   "c": "DC0321",
+   "m": "Gán vào Chuyền 3 · Chóp 3 · Bên phải",
+   "by": "17"
+  },
+  {
+   "t": "2026-12-31T07:32:33.911Z",
+   "c": "DC0311",
+   "m": "Gán vào Chuyền 3 · Chóp 3 · Bên phải",
+   "by": "16"
+  },
+  {
+   "t": "2026-12-31T07:31:48.745Z",
+   "c": "DC0310",
+   "m": "Gán vào Chuyền 3 · Chóp 3 · Bên phải",
+   "by": "15"
+  },
+  {
+   "t": "2026-12-31T07:30:30.212Z",
+   "c": "DC0312",
+   "m": "Gán vào Chuyền 3 · Chóp 3 · Bên phải",
+   "by": "13"
+  },
+  {
+   "t": "2026-12-31T07:29:09.845Z",
+   "c": "DC0324",
+   "m": "Gán vào Chuyền 3 · Thành phẩm 3 · Bên trái",
+   "by": "12"
+  },
+  {
+   "t": "2026-12-31T07:27:56.740Z",
+   "c": "DC0051",
+   "m": "Gán vào Chuyền 3 · Thành phẩm 3 · Bên trái",
+   "by": "11"
+  },
+  {
+   "t": "2026-12-31T07:26:32.352Z",
+   "c": "DC0016",
+   "m": "Gán vào Chuyền 3 · Thành phẩm 3 · Bên trái",
+   "by": "10"
+  },
+  {
+   "t": "2026-12-31T07:25:28.773Z",
+   "c": "DC0327",
+   "m": "Gán vào Chuyền 3 · Thành phẩm 3 · Bên trái",
+   "by": "9"
+  },
+  {
+   "t": "2026-12-31T07:24:47.924Z",
+   "c": "DC0293",
+   "m": "Gán vào Chuyền 3 · Thành phẩm 3 · Bên trái",
+   "by": "8"
+  },
+  {
+   "t": "2026-12-31T07:23:52.992Z",
+   "c": "DC0255",
+   "m": "Gán vào Chuyền 3 · Thành phẩm 3 · Bên trái",
+   "by": "7"
+  },
+  {
+   "t": "2026-12-31T07:20:48.177Z",
+   "c": "DC0339",
+   "m": "Gán vào Chuyền 3 · Chóp 3 · Bên trái",
+   "by": "6"
+  },
+  {
+   "t": "2026-12-31T07:20:06.218Z",
+   "c": "DC0263",
+   "m": "Gán vào Chuyền 3 · Chóp 3 · Bên trái",
+   "by": "5"
+  },
+  {
+   "t": "2026-12-31T07:19:15.216Z",
+   "c": "DC0258",
+   "m": "Gán vào Chuyền 3 · Chóp 3 · Bên trái",
+   "by": "4"
+  },
+  {
+   "t": "2026-12-31T07:18:39.597Z",
+   "c": "DC0277",
+   "m": "Gán vào Chuyền 3 · Chóp 3 · Bên trái",
+   "by": "3"
+  },
+  {
+   "t": "2026-12-31T07:18:06.492Z",
+   "c": "DC0286",
+   "m": "Gán vào Chuyền 3 · Chóp 3 · Bên trái",
+   "by": "2"
+  },
+  {
+   "t": "2026-12-31T07:17:07.561Z",
+   "c": "DC0296",
+   "m": "Gán vào Chuyền 3 · Chóp 3 · Bên trái",
+   "by": "1"
+  },
+  {
+   "t": "2026-12-31T07:13:39.300Z",
+   "c": "DC0322",
+   "m": "Gán vào Chuyền 2 · Chóp 2 · Bên phải",
+   "by": "26"
+  },
+  {
+   "t": "2026-12-31T07:12:32.216Z",
+   "c": "DC0319",
+   "m": "Gán vào Chuyền 2 · Chóp 2 · Bên phải",
+   "by": "25"
+  },
+  {
+   "t": "2026-12-31T07:12:00.863Z",
+   "c": "DC0303",
+   "m": "Gán vào Chuyền 2 · Chóp 2 · Bên phải",
+   "by": "24"
+  },
+  {
+   "t": "2026-12-31T07:11:01.231Z",
+   "c": "DC0315",
+   "m": "Gán vào Chuyền 2 · Chóp 2 · Bên phải",
+   "by": "23"
+  },
+  {
+   "t": "2026-12-31T07:10:26.555Z",
+   "c": "DC0320",
+   "m": "Gán vào Chuyền 2 · Chóp 2 · Bên phải",
+   "by": "22"
+  },
+  {
+   "t": "2026-12-31T07:08:16.188Z",
+   "c": "DC0044",
+   "m": "Gán vào Chuyền 2 · Thành phẩm 2 · Bên phải",
+   "by": "21"
+  },
+  {
+   "t": "2026-12-31T07:07:39.074Z",
+   "c": "DC0019",
+   "m": "Gán vào Chuyền 2 · Thành phẩm 2 · Bên phải",
+   "by": "20"
+  },
+  {
+   "t": "2026-12-31T07:06:37.463Z",
+   "c": "DC0274",
+   "m": "Chuyển từ Chuyền 1 · Thành phẩm 1 · Bên trái sang Chuyền 2 · Thành phẩm 2 · Bên phải",
+   "by": "19"
+  },
+  {
+   "t": "2026-12-31T07:04:43.598Z",
+   "c": "DC0033",
+   "m": "Gán vào Chuyền 2 · Thành phẩm 2 · Bên phải",
+   "by": "18"
+  },
+  {
+   "t": "2026-12-31T07:02:25.777Z",
+   "c": "DC0292",
+   "m": "Gán vào Chuyền 2 · Thành phẩm 2 · Bên phải",
+   "by": "17"
+  },
+  {
+   "t": "2026-12-31T07:01:38.585Z",
+   "c": "DC0242",
+   "m": "Gán vào Chuyền 2 · Thành phẩm 2 · Bên phải",
+   "by": "16"
+  },
+  {
+   "t": "2026-12-31T06:59:57.252Z",
+   "c": "DC0299",
+   "m": "Gán vào Chuyền 2 · Thành phẩm 2 · Bên phải",
+   "by": "15"
+  },
+  {
+   "t": "2026-12-31T06:59:08.278Z",
+   "c": "DC0329",
+   "m": "Gán vào Chuyền 2 · Thành phẩm 2 · Bên phải",
+   "by": "14"
+  },
+  {
+   "t": "2026-12-31T06:57:44.014Z",
+   "c": "DC0008",
+   "m": "Gán vào Chuyền 2 · Thành phẩm 2 · Bên trái",
+   "by": "13"
+  },
+  {
+   "t": "2026-12-31T06:57:12.329Z",
+   "c": "DC0264",
+   "m": "Gán vào Chuyền 2 · Thành phẩm 2 · Bên trái",
+   "by": "12"
+  },
+  {
+   "t": "2026-12-31T06:52:05.861Z",
+   "c": "DC0328",
+   "m": "Gán vào Chuyền 2 · Thành phẩm 2 · Bên trái",
+   "by": "11"
+  },
+  {
+   "t": "2026-12-31T06:51:18.217Z",
+   "c": "DC0342",
+   "m": "Gán vào Chuyền 2 · Thành phẩm 2 · Bên trái",
+   "by": "10"
+  },
+  {
+   "t": "2026-12-31T06:50:36.664Z",
+   "c": "DC0298",
+   "m": "Gán vào Chuyền 2 · Chóp 2 · Bên trái",
+   "by": "9"
+  },
+  {
+   "t": "2026-12-31T06:49:33.858Z",
+   "c": "DC0035",
+   "m": "Gán vào Chuyền 2 · Chóp 2 · Bên trái",
+   "by": "8"
+  },
+  {
+   "t": "2026-12-31T06:48:26.408Z",
+   "c": "DC0245",
+   "m": "Gán vào Chuyền 2 · Chóp 2 · Bên trái",
+   "by": "7"
+  },
+  {
+   "t": "2026-12-31T06:47:23.851Z",
+   "c": "DC0279",
+   "m": "Chuyển từ Chuyền 2 · Chóp 1 · Bên trái sang Chuyền 2 · Chóp 2 · Bên trái",
+   "by": "6"
+  },
+  {
+   "t": "2026-12-31T06:47:02.483Z",
+   "c": "DC0285",
+   "m": "Chuyển từ Chuyền 2 · Chóp 1 · Bên trái sang Chuyền 2 · Chóp 2 · Bên trái",
+   "by": "6"
+  },
+  {
+   "t": "2026-12-31T06:46:41.459Z",
+   "c": "DC0262",
+   "m": "Chuyển từ Chuyền 2 · Chóp 1 · Bên trái sang Chuyền 2 · Chóp 2 · Bên trái",
+   "by": "6"
+  },
+  {
+   "t": "2026-12-31T06:46:15.299Z",
+   "c": "DC0290",
+   "m": "Chuyển từ Chuyền 2 · Chóp 1 · Bên trái sang Chuyền 2 · Chóp 2 · Bên trái",
+   "by": "6"
+  },
+  {
+   "t": "2026-12-31T06:45:40.195Z",
+   "c": "DC0260",
+   "m": "Chuyển từ Chuyền 2 · Chóp 1 · Bên trái sang Chuyền 2 · Chóp 2 · Bên trái",
+   "by": "6"
+  },
+  {
+   "t": "2026-12-31T06:44:54.481Z",
+   "c": "DC0246",
+   "m": "Gán vào Chuyền 2 · Chóp 2 · Bên trái",
+   "by": "6"
+  },
+  {
+   "t": "2026-12-31T06:44:04.510Z",
+   "c": "DC0260",
+   "m": "Gán vào Chuyền 2 · Chóp 1 · Bên trái",
+   "by": "5"
+  },
+  {
+   "t": "2026-12-31T06:43:06.271Z",
+   "c": "DC0290",
+   "m": "Gán vào Chuyền 2 · Chóp 1 · Bên trái",
+   "by": "4"
+  },
+  {
+   "t": "2026-12-31T06:42:14.560Z",
+   "c": "DC0262",
+   "m": "Gán vào Chuyền 2 · Chóp 1 · Bên trái",
+   "by": "3"
+  },
+  {
+   "t": "2026-12-31T06:41:42.101Z",
+   "c": "DC0285",
+   "m": "Gán vào Chuyền 2 · Chóp 1 · Bên trái",
+   "by": "2"
+  },
+  {
+   "t": "2026-12-31T06:40:48.661Z",
+   "c": "DC0279",
+   "m": "Gán vào Chuyền 2 · Chóp 1 · Bên trái",
+   "by": "1"
+  },
+  {
+   "t": "2026-12-31T06:39:59.169Z",
+   "c": "DC0058",
+   "m": "Gán vào Chuyền 1 · Chóp 1 · Bên phải",
+   "by": "23"
+  },
+  {
+   "t": "2026-12-31T06:39:25.243Z",
+   "c": "DC0316",
+   "m": "Gán vào Chuyền 1 · Chóp 1 · Bên phải",
+   "by": "22"
+  },
+  {
+   "t": "2026-12-31T06:37:29.450Z",
+   "c": "DC0306",
+   "m": "Gán vào Chuyền 1 · Chóp 1 · Bên phải",
+   "by": "21"
+  },
+  {
+   "t": "2026-12-31T06:36:51.678Z",
+   "c": "DC0307",
+   "m": "Gán vào Chuyền 1 · Chóp 1 · Bên phải",
+   "by": "20"
+  },
+  {
+   "t": "2026-12-31T06:36:19.149Z",
+   "c": "DC0037",
+   "m": "Gán vào Chuyền 1 · Chóp 1 · Bên phải",
+   "by": "19"
+  },
+  {
+   "t": "2026-12-31T06:35:52.653Z",
+   "c": "DC0036",
+   "m": "Gán vào Chuyền 1 · Chóp 1 · Bên phải",
+   "by": "18"
+  },
+  {
+   "t": "2026-12-31T06:25:24.584Z",
+   "c": "DC0020",
+   "m": "Gán vào Chuyền 1 · Thành phẩm 1 · Bên phải",
+   "by": "17"
+  },
+  {
+   "t": "2026-12-31T06:24:23.485Z",
+   "c": "DC0034",
+   "m": "Gán vào Chuyền 1 · Thành phẩm 1 · Bên phải",
+   "by": "17"
+  },
+  {
+   "t": "2026-12-31T06:23:50.194Z",
+   "c": "DC0295",
+   "m": "Gán vào Chuyền 1 · Thành phẩm 1 · Bên phải",
+   "by": "16"
+  },
+  {
+   "t": "2026-12-31T06:21:59.701Z",
+   "c": "DC0015",
+   "m": "Gán vào Chuyền 1 · Thành phẩm 1 · Bên phải",
+   "by": "15"
+  },
+  {
+   "t": "2026-12-31T06:20:24.551Z",
+   "c": "DC0282",
+   "m": "Gán vào Chuyền 1 · Thành phẩm 1 · Bên phải",
+   "by": "14"
+  },
+  {
+   "t": "2026-12-31T06:19:36.605Z",
+   "c": "DC0009",
+   "m": "Gán vào Chuyền 1 · Thành phẩm 1 · Bên phải",
+   "by": "13"
+  },
+  {
+   "t": "2026-12-31T06:18:49.286Z",
+   "c": "DC0012",
+   "m": "Gán vào Chuyền 1 · Thành phẩm 1 · Bên trái",
+   "by": "13"
+  },
+  {
+   "t": "2026-12-31T06:18:05.140Z",
+   "c": "DC0274",
+   "m": "Gán vào Chuyền 1 · Thành phẩm 1 · Bên trái",
+   "by": "12"
+  },
+  {
+   "t": "2026-12-31T06:17:15.284Z",
+   "c": "DC0013",
+   "m": "Gán vào Chuyền 1 · Thành phẩm 1 · Bên trái",
+   "by": "11"
+  },
+  {
+   "t": "2026-12-31T06:16:34.832Z",
+   "c": "DC0325",
+   "m": "Gán vào Chuyền 1 · Thành phẩm 1 · Bên trái",
+   "by": "10"
+  },
+  {
+   "t": "2026-12-31T06:15:35.726Z",
+   "c": "DC0265",
+   "m": "Gán vào Chuyền 1 · Thành phẩm 1 · Bên trái",
+   "by": "9"
+  },
+  {
+   "t": "2026-12-31T06:15:00.623Z",
+   "c": "DC0259",
+   "m": "Gán vào Chuyền 1 · Thành phẩm 1 · Bên trái",
+   "by": "8"
+  },
+  {
+   "t": "2026-12-31T06:13:57.589Z",
+   "c": "DC0039",
+   "m": "Gán vào Chuyền 1 · Thành phẩm 1 · Bên trái",
+   "by": "7"
+  },
+  {
+   "t": "2026-12-31T06:13:20.526Z",
+   "c": "DC0038",
+   "m": "Gán vào Chuyền 1 · Chóp 1 · Bên trái",
+   "by": "6"
+  },
+  {
+   "t": "2026-12-31T06:12:42.585Z",
+   "c": "DC0266",
+   "m": "Gán vào Chuyền 1 · Chóp 1 · Bên trái",
+   "by": "5"
+  },
+  {
+   "t": "2026-12-31T06:11:22.406Z",
+   "c": "DC0284",
+   "m": "Gán vào Chuyền 1 · Chóp 1 · Bên trái",
+   "by": "4"
+  },
+  {
+   "t": "2026-12-31T06:10:14.348Z",
+   "c": "DC0297",
+   "m": "Gán vào Chuyền 1 · Chóp 1 · Bên trái",
+   "by": "3"
+  },
+  {
+   "t": "2026-12-31T06:06:35.052Z",
+   "c": "DC0276",
+   "m": "Gán vào Chuyền 1 · Chóp 1 · Bên trái",
+   "by": "1"
+  },
+  {
+   "t": "2026-12-31T06:05:53.200Z",
+   "c": "DC0272",
+   "m": "Gán vào Chuyền 1 · Chóp 1 · Bên trái",
+   "by": "1"
+  },
+  {
+   "t": "2026-12-31T04:37:26.137Z",
+   "c": "DC0271",
+   "m": "Gán vào Chuyền 1 · Chóp 1 · Bên trái",
+   "by": "2"
+  },
+  {
+   "t": "2026-12-31T04:37:26.127Z",
+   "c": "DC0297",
+   "m": "Bị thay bằng máy DC0271 tại Chuyền 1 · Chóp 1 · Bên trái",
+   "by": "2"
+  },
+  {
+   "t": "2026-12-31T04:34:50.088Z",
+   "c": "DC0297",
+   "m": "Gán vào Chuyền 1 · Chóp 1 · Bên trái",
+   "by": "3"
+  },
+  {
+   "t": "2026-12-31T04:34:50.088Z",
+   "c": "DC0271",
+   "m": "Bị thay bằng máy DC0297 tại Chuyền 1 · Chóp 1 · Bên trái",
+   "by": "3"
+  },
+  {
+   "t": "2026-12-31T04:33:37.429Z",
+   "c": "DC0271",
+   "m": "Gán vào Chuyền 1 · Chóp 1 · Bên trái",
+   "by": "2"
+  },
+  {
+   "t": "2026-12-31T04:33:37.426Z",
+   "c": "DC0276",
+   "m": "Bị thay bằng máy DC0271 tại Chuyền 1 · Chóp 1 · Bên trái",
+   "by": "2"
+  },
+  {
+   "t": "2026-12-31T04:32:48.152Z",
+   "c": "DC0276",
+   "m": "Gán vào Chuyền 1 · Chóp 1 · Bên trái",
+   "by": "1"
+  },
+  {
+   "t": "2026-12-03T12:34:51.518Z",
+   "c": "DC0024",
+   "m": "Gán vào Chuyền 1 · Chóp 1 bên trái"
+  }
+ ]
+}
